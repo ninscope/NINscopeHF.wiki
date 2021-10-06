@@ -23,6 +23,7 @@ Place heatshrink to fix the wire with the tube
 ![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/6place_heatshrink.png)
 
 Place the screw into the housing for the electronics
+
 ![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/7place_screws.png)
 
 And it is ready and continue the next steps on the NINscope hardware page. [https://github.com/ninscope/Hardware](https://github.com/ninscope/Hardware)
