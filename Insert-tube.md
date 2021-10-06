@@ -1,2 +1,24 @@
-
+file down the Harwin spring probe ( P13-0123 ) in two parts. Make sure you don't crush the probe.
 ![]( https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/1cut_pin.png)
+
+Remove the spring out of the probe.
+![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/2remove_spring.png)
+
+Check the size.
+![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/3size.png)
+
+Insert the empty probe into the interface PCB and solder it.
+![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/4insert_pin.png)
+
+Place the trasnparant tube on to the probe. You can buy the tube here ([RS-stocknr.:321-2082](https://nl.rs-online.com/web/p/cable-sleeves/3212082/?sra=pstk). Glue it with a small amount of quick set epoxy [RS-stocknr.:132-605](https://nl.rs-online.com/web/p/adhesives/0132605)
+![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/5place_tube.png)
+
+Place heatshrink to fix the wire with the tube
+![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/6place_heatshrink.png)
+
+Place the screw into the housing for the electronics
+![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/7place_screws.png)
+
+And it is ready and continue the next steps on the NINscope hardware page. [https://github.com/ninscope/Hardware](https://github.com/ninscope/Hardware)
+![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/8final.png)
+
