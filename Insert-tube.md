@@ -1,3 +1,3 @@
-![](NINscopeHF/Hardware/img/1cut_pin.png)
+![]( ninscope/NINscopeHF/Hardware/img/1cut_pin.png)
 
 
