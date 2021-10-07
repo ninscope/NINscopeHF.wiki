@@ -1,8 +1,8 @@
-file down the Harwin spring probe ( P13-0123 ) in two parts. Make sure you don't crush the probe.
+File down the Harwin spring probe ( P13-0123 ) in two parts. Make sure to not crush the probe.
 
 ![]( https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/1cut_pin.png)
 
-Remove the spring out of the probe.
+Remove the spring from the probe.
 
 ![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/2remove_spring.png)
 
@@ -14,7 +14,7 @@ Insert the empty probe into the interface PCB and solder it.
 
 ![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/4insert_pin.png)
 
-Place the trasnparant tube on to the probe. You can buy the tube here ([RS-stocknr.:321-2082](https://nl.rs-online.com/web/p/cable-sleeves/3212082/?sra=pstk). Glue it with a small amount of quick set epoxy [RS-stocknr.:132-605](https://nl.rs-online.com/web/p/adhesives/0132605)
+Place the trasnparant tubing on to the probe. You can buy the tubing here ([RS-stocknr.:321-2082](https://nl.rs-online.com/web/p/cable-sleeves/3212082/?sra=pstk). Glue it in place with a small amount of quick set epoxy [RS-stocknr.:132-605](https://nl.rs-online.com/web/p/adhesives/0132605)
 
 ![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/5place_tube.png)
 
