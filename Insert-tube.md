@@ -6,7 +6,7 @@ Remove the spring from the probe.
 
 ![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/2remove_spring.png)
 
-Check the size.
+Check the size (ruler in photo indicates mm).
 
 ![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/3size.png)
 
