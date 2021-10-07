@@ -18,7 +18,7 @@ Connect the transparent tubing to the probe. You can purchase the tubing here ([
 
 ![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/5place_tube.png)
 
-Place a heatshrink to hold together the wire with and the flexible tubing.
+Place a heatshrink to hold together the wire and the flexible tubing.
 
 ![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/6place_heatshrink.png)
 
