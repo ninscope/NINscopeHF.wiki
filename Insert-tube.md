@@ -18,11 +18,11 @@ Connect the transparent tubing to the probe. You can purchase the tubing here ([
 
 ![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/5place_tube.png)
 
-Place heatshrink to fix the wire with the tube
+Place a heatshrink to hold together the wire with and the flexible tubing.
 
 ![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/6place_heatshrink.png)
 
-Insert two diagonally opposed screws into the 3D printed electronics housing for the electronics.
+Insert two diagonally opposed screws into the 3D printed electronics housing.
 
 ![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/7place_screws.png)
 
