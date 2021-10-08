@@ -1,7 +1,7 @@
 The NINscopeHF hardware utilizes the regular NINscope design with some specific modifications. Most of the assembly steps follow those already documented on our regular NINscope hardware page (https://github.com/ninscope/Hardware), which contains step-by-step instructions. 
  
 ### Guidelines for building a NINscopeHF 
-After completing steps 1-2 in our step-by-step tutorial for the regular NINscope (https://github.com/ninscope/Hardware), a metal tube needs to be inserted in the top PCB of the PCB assembly to attach flexible tubing, which allows pressurized air to flow onto the sensor PCB and cool it [( insert tube )](https://github.com/ninscope/NINscopeHF/wiki/Insert-tube). 
+After completing steps 1-2 in our step-by-step tutorial for the regular NINscope (https://github.com/ninscope/Hardware), a metal tube needs to be inserted in the top PCB of the PCB assembly to attach flexible tubing, which allows pressurized air to flow onto the sensor PCB and cool it [[Insert metal tube and mount PCB assembly in new holder )](https://github.com/ninscope/NINscopeHF/wiki/Insert-metal-tube-and-mount-PCB-assembly-in-new-holder). 
 
 ### New 3D printed PCB assembly holder
 
