@@ -22,7 +22,7 @@ Place a heatshrink to hold together the wire and the flexible tubing.
 
 ![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/6place_heatshrink.png)
 
-Insert two diagonally opposed screws into the 3D printed electronics housing and mount the electronics assembly containing the two PCBs by carefully tightening the screws.
+Insert two diagonally opposed screws into the [3D printed electronics housing](https://github.com/ninscope/NINscopeHF/blob/main/Hardware/sensor_holder_HF.stp) and mount the electronics assembly containing the two PCBs by carefully tightening the screws.
 
 ![](https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/7place_screws.png)
 
