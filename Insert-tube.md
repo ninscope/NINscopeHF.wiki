@@ -1,4 +1,4 @@
-File down the Harwin spring probe ( P13-0123 ) in two parts. Make sure to not crush the probe.
+File down the Harwin spring probe [P13-0123](https://www.harwin.com/products/P13-0123/)( P13-0123 ) in two parts. Make sure to not crush the probe.
 
 ![]( https://github.com/ninscope/NINscopeHF/blob/40df7d32851b238f5501ae2a61532418702a1af5/Hardware/img/1cut_pin.png)
 
