@@ -1,7 +1,7 @@
 The NINscopeHF hardware utilizes the regular NINscope design with some specific modifications. Most of the assembly steps follow those already documented on our regular NINscope [hardware page](https://github.com/ninscope/Hardware), which contains step-by-step instructions. 
  
 ### Guidelines for building a NINscopeHF 
-After completing steps 1-2 in our step-by-step tutorial for the regular NINscope [here](https://github.com/ninscope/Hardware/wiki/1.-Wiring:-excitation-LED-and-optogenetic-connector), a metal tube needs to be inserted in the top PCB of the PCB assembly to attach flexible tubing, which allows pressurized air to flow onto the sensor PCB and cool it. The PCB assembly is then mounted in the printed holder [[Insert metal tube and mount PCB assembly in new holder]](https://github.com/ninscope/NINscopeHF/wiki/Insert-metal-tube-and-mount-PCB-assembly-in-new-holder). 
+After completing steps 1-2 in our [step-by-step tutorial](https://github.com/ninscope/Hardware/wiki/1.-Wiring:-excitation-LED-and-optogenetic-connector) for the regular NINscope, a metal tube needs to be inserted in the top PCB of the PCB assembly to attach flexible tubing, which allows pressurized air to flow onto the sensor PCB and cool it. The PCB assembly is then mounted in the printed holder [[Insert metal tube and mount PCB assembly in new holder]](https://github.com/ninscope/NINscopeHF/wiki/Insert-metal-tube-and-mount-PCB-assembly-in-new-holder). 
 
 ### New 3D printed PCB assembly holder
 
