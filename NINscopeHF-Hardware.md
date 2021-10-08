@@ -1,3 +1,5 @@
+# NINscopeHF Hardware
+
 The NINscopeHF hardware utilizes the regular NINscope design with some specific modifications. Most of the assembly steps follow those already documented on our regular NINscope [hardware page](https://github.com/ninscope/Hardware), which contains step-by-step instructions. 
  
 ### Guidelines for building a NINscopeHF 
